@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Intercelestial Detector Block",
+  "version": "1.0.0",
+  "description": "Blocks Intercelestial's overlay detector before it reaches the page.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://intercelestial.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "intercelestial_detector",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||intercelestial.com/t2c67a267e53/js/26cbae753ad4cc3e_module",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  }
+]

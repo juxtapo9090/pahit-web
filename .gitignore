@@ -1,0 +1,15 @@
+# build output
+target/
+node_modules/
+
+# local signing keys and packed artefacts
+*.pem
+*.crx
+*.zip
+
+# Brave/Chrome writes this when an unpacked extension runs; it is machine-specific
+_metadata/
+
+# screenshots and local archives
+*.png
+Archived/
